@@ -1,0 +1,1 @@
+# BIL545-Gelir-tahmini-ve-adillik
